@@ -265,7 +265,7 @@ body{background:#e8e1d3}
   <button id="soundBtn" onclick="window.__soundTest&&window.__soundTest()">🔈 Toca para activar el sonido</button>
   <div class="choice">
     <button class="btn" data-home="marta">Salir de casa de Marta<small>Vallehermoso 34</small></button>
-    <button class="btn alt" data-home="yo">Salir de mi casa<small>Avenida de América 28</small></button>
+    <button class="btn alt" data-home="yo">Salir de casa de Raúl<small>Avenida de América 28</small></button>
     <button class="btn ghost" id="continueBtn" style="display:none">Continuar partida</button>
   </div>
 </div>
@@ -1184,9 +1184,12 @@ document.querySelectorAll("[data-nav]").forEach(b=>b.onclick=()=>{ const n=b.dat
 $("#hudFace").innerHTML=chibi("m").replace('viewBox="0 0 100 180"','viewBox="16 10 68 68"');
 { const ta=$("#titleArt"); ta.innerHTML=`<div style="position:absolute;left:0;right:0;top:0;height:62%">${BG.street()}</div>`;
   ta.firstChild.firstChild.style.cssText="width:100%;height:100%";
-  const wrap=h("div",{style:"position:absolute;left:0;right:0;top:27%;height:31%;display:flex;justify-content:center;gap:2%"});
+  const wrap=h("div",{style:"position:absolute;left:0;right:0;top:17%;height:27%;display:flex;justify-content:center;gap:2%"});
   ["m","y"].forEach(w=>wrap.append(h("div",{style:`height:${w==="m"?93:100}%;align-self:flex-end;aspect-ratio:5/9`,html:`<div class="bob">${chibi(w)}</div>`})));
-  ta.append(wrap); }
+  ta.append(wrap);
+  const fit=()=>{ const h1=$("#title h1"), H=ta.clientHeight; if(!h1||!H) return; let t=0,e=h1; while(e&&e!==ta.parentNode){ t+=e.offsetTop; e=e.offsetParent; } if(e!==ta.parentNode) t=h1.offsetTop;
+    const bottom=Math.min(H*.5, t-8); const hh=Math.max(H*.14, Math.min(H*.27, bottom-H*.08)); wrap.style.top=(bottom-hh)+"px"; wrap.style.height=hh+"px"; };
+  addEventListener("resize",fit); [0,200,800,2000].forEach(d=>setTimeout(fit,d)); }
 document.querySelectorAll("[data-home]").forEach(b=>b.onclick=async()=>{ S=fresh(); S.home=b.dataset.home; S.loc=S.home==="yo"?"casaY":"casaM"; save(); squeak();
   await playCine([["bg","home"],["card","Madrid con Martunchi","Un día perfecto"],["put","m",58],["put","y",38],["n","Sábado. Salís desde {home}."],["m","¿Qué plan tenemos hoy?"],["sq"],["y","Uno perfecto. Sigue los pines que botan en el mapa."],["n","Las misiones secundarias se hacen cuando quieras. Las flores 💐 hacen falta para el final."],["out"]]);
   show("#mapScreen"); renderMap(); centerOn(byId(S.loc)); });
