@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Madrid·Marta">
+<meta name="apple-mobile-web-app-title" content="Martunchi">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#d9653b">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)" href="img/splash-1170x2532.jpg">
 <link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)" href="img/splash-1179x2556.jpg">
 <link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)" href="img/splash-1290x2796.jpg">
-<title>Madrid con Marta</title>
+<title>Madrid con Martunchi</title>
 <meta name="claude:search" content="Juego de aventura cozy para el móvil por un mapa ilustrado de Madrid, con dos muñequitos que viajan entre sitios, cinemáticas con diálogos y minijuegos (memoria, moto, pádel, metro, cocina, preguntas). Se llena un álbum de fotos con pegatinas. Estilo pastel, redondeado y tierno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -257,10 +257,10 @@ body{background:#e8e1d3}
 </head>
 <body>
 
-<div id="loading"><div class="lwrap"><div class="lchars" id="lchars"></div><div class="ltitle">Madrid con Marta</div><div class="lbar"><i id="lfill"></i></div><div class="ltxt" id="ltxt">Cargando recuerdos…</div></div></div>
+<div id="loading"><div class="lwrap"><div class="lchars" id="lchars"></div><div class="ltitle">Madrid con Martunchi</div><div class="lbar"><i id="lfill"></i></div><div class="ltxt" id="ltxt">Cargando recuerdos…</div></div></div>
 <div id="title" class="screen on">
   <div id="titleArt"></div>
-  <h1>Madrid<br>con <span>Marta</span></h1>
+  <h1>Madrid<br>con <span>Martunchi</span></h1>
   <div class="tag">Un día en Madrid · 7 capítulos</div>
   <button id="soundBtn" onclick="window.__soundTest&&window.__soundTest()">🔈 Toca para activar el sonido</button>
   <div class="choice">
@@ -1188,7 +1188,7 @@ $("#hudFace").innerHTML=chibi("m").replace('viewBox="0 0 100 180"','viewBox="16 
   ["m","y"].forEach(w=>wrap.append(h("div",{style:`height:${w==="m"?93:100}%;align-self:flex-end;aspect-ratio:5/9`,html:`<div class="bob">${chibi(w)}</div>`})));
   ta.append(wrap); }
 document.querySelectorAll("[data-home]").forEach(b=>b.onclick=async()=>{ S=fresh(); S.home=b.dataset.home; S.loc=S.home==="yo"?"casaY":"casaM"; save(); squeak();
-  await playCine([["bg","home"],["card","Madrid con Marta","Un día perfecto"],["put","m",58],["put","y",38],["n","Sábado. Salís desde {home}."],["m","¿Qué plan tenemos hoy?"],["sq"],["y","Uno perfecto. Sigue los pines que botan en el mapa."],["n","Las misiones secundarias se hacen cuando quieras. Las flores 💐 hacen falta para el final."],["out"]]);
+  await playCine([["bg","home"],["card","Madrid con Martunchi","Un día perfecto"],["put","m",58],["put","y",38],["n","Sábado. Salís desde {home}."],["m","¿Qué plan tenemos hoy?"],["sq"],["y","Uno perfecto. Sigue los pines que botan en el mapa."],["n","Las misiones secundarias se hacen cuando quieras. Las flores 💐 hacen falta para el final."],["out"]]);
   show("#mapScreen"); renderMap(); centerOn(byId(S.loc)); });
 if(S.home){ const c=$("#continueBtn"); c.style.display=""; c.onclick=()=>{ squeak(); show("#mapScreen"); renderMap(); centerOn(byId(S.loc)||byId("casaM")); }; }
 $("#ov").addEventListener("click",e=>{ if(e.target.id==="ov") closeSheet(); });
