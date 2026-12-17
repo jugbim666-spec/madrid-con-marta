@@ -1140,7 +1140,7 @@ GAMES.bernabeu=(m,ok)=>{
     save(); setTimeout(()=>win(m,S.bernabeu>=3?"Pegatina: 📱 Lo vemos en el móvil":`Vuelve a intentarlo (${S.bernabeu}/3)… spoiler: no habrá entradas.`),1500); } };
 };
 GAMES.pizza=(m,ok)=>{
-  const steps=[["🫓","Masa"],["🍅","Tomate"],["🧀","Mozzarella"],["🍄","Setas shimeji"],["🔥","Al horno"]]; let i=0;
+  const steps=[["🫓","Masa"],["🧀","Mozzarella"],["🧄","Sofrito de ajo"],["🍄","Shimeji"],["🧀","Gorgonzola"],["🌰","Nueces"],["🍯","Miel"],["🔥","Al horno"]]; let i=0;
   sheet.append(h("p",{},"Haz la pizza en orden."));
   const msg=h("div",{class:"msg"},"Paso 1: "+steps[0][1]); const g=h("div",{class:"grid",style:"grid-template-columns:repeat(3,1fr)"});
   shuffle(steps.concat([["🍍","Piña"]])).forEach(([e,n])=>{ const t=h("button",{class:"tile"},e,h("small",{},n)); t.onclick=()=>{ if(t.classList.contains("ok")) return;
